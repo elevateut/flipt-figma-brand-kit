@@ -1,0 +1,360 @@
+{
+  "$schema": "https://tokens.studio/schemas/collections.json",
+  "$description": "FLiPT brand tokens for Figma (Tokens Studio). Mirrors production palette, typography, spacing, and surfaces.",
+  "$metadata": {
+    "tokenSetOrder": [
+      "core",
+      "semantic",
+      "light",
+      "dark"
+    ]
+  },
+  "core": {
+    "color": {
+      "flipt": {
+        "primary": { "value": "#00A69C", "type": "color" },
+        "primary-hover": { "value": "#00857A", "type": "color" },
+        "secondary": { "value": "#0068BA", "type": "color" },
+        "secondary-hover": { "value": "#005298", "type": "color" },
+        "dark": { "value": "#404041", "type": "color" },
+        "white": { "value": "#FFFFFF", "type": "color" },
+        "coral": { "value": "#FF6B6B", "type": "color" },
+        "amber": { "value": "#FFB347", "type": "color" },
+        "soft-surface": { "value": "#F3FAF9", "type": "color" }
+      },
+      "gradient": {
+        "brand": { "value": "linear-gradient(135deg, #00A69C 0%, #0068BA 100%)", "type": "color" }
+      }
+    },
+    "fontFamilies": {
+      "heading": { "value": "Karla", "type": "fontFamilies" },
+      "body": { "value": "Karla, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif", "type": "fontFamilies" }
+    },
+    "fontWeights": {
+      "karla-regular": { "value": "400", "type": "fontWeights" },
+      "karla-semibold": { "value": "600", "type": "fontWeights" },
+      "karla-bold": { "value": "700", "type": "fontWeights" },
+      "karla-extrabold": { "value": "800", "type": "fontWeights" }
+    },
+    "radius": {
+      "lg": { "value": "12", "type": "borderRadius" },
+      "md": { "value": "8", "type": "borderRadius" }
+    },
+    "spacing": {
+      "4": { "value": "4", "type": "spacing" },
+      "8": { "value": "8", "type": "spacing" },
+      "12": { "value": "12", "type": "spacing" },
+      "16": { "value": "16", "type": "spacing" },
+      "20": { "value": "20", "type": "spacing" },
+      "24": { "value": "24", "type": "spacing" }
+    }
+  },
+  "semantic": {
+    "color": {
+      "primary": { "value": "{core.color.flipt.primary}", "type": "color" },
+      "primary-hover": { "value": "{core.color.flipt.primary-hover}", "type": "color" },
+      "secondary": { "value": "{core.color.flipt.secondary}", "type": "color" },
+      "secondary-hover": { "value": "{core.color.flipt.secondary-hover}", "type": "color" },
+      "accent": { "value": "{core.color.flipt.primary}", "type": "color" },
+      "success": { "value": "{core.color.flipt.primary}", "type": "color" },
+      "info": { "value": "{core.color.flipt.secondary}", "type": "color" },
+      "warning": { "value": "#f59e0b", "type": "color" },
+      "danger": { "value": "#ef4444", "type": "color" },
+      "text": {
+        "primary": { "value": "#2d3748", "type": "color" },
+        "secondary": { "value": "#4a5568", "type": "color" },
+        "muted": { "value": "#718096", "type": "color" }
+      },
+      "border": { "value": "rgba(0, 0, 0, 0.125)", "type": "color" },
+      "surface": {
+        "1": { "value": "#ffffff", "type": "color" },
+        "2": { "value": "#f8f9fa", "type": "color" },
+        "3": { "value": "#e9ecef", "type": "color" }
+      }
+    }
+  },
+  "light": {
+    "color": {
+      "text": {
+        "primary": { "value": "#2d3748", "type": "color" },
+        "secondary": { "value": "#4a5568", "type": "color" },
+        "muted": { "value": "#718096", "type": "color" }
+      },
+      "border": { "value": "rgba(0, 0, 0, 0.125)", "type": "color" },
+      "surface": {
+        "1": { "value": "#ffffff", "type": "color" },
+        "2": { "value": "#f8f9fa", "type": "color" },
+        "3": { "value": "#e9ecef", "type": "color" }
+      }
+    }
+  },
+  "typography": {
+    "text": {
+      "heading": {
+        "h1": {
+          "value": {
+            "fontFamily": "{core.fontFamilies.heading}",
+            "fontWeight": "{core.fontWeights.karla-extrabold}",
+            "fontSize": "48",
+            "lineHeight": "56",
+            "letterSpacing": "-0.02",
+            "paragraphSpacing": "0"
+          },
+          "type": "typography"
+        },
+        "h2": {
+          "value": {
+            "fontFamily": "{core.fontFamilies.heading}",
+            "fontWeight": "{core.fontWeights.karla-extrabold}",
+            "fontSize": "40",
+            "lineHeight": "48",
+            "letterSpacing": "-0.02",
+            "paragraphSpacing": "0"
+          },
+          "type": "typography"
+        },
+        "h3": {
+          "value": {
+            "fontFamily": "{core.fontFamilies.heading}",
+            "fontWeight": "{core.fontWeights.karla-extrabold}",
+            "fontSize": "32",
+            "lineHeight": "40",
+            "letterSpacing": "-0.02",
+            "paragraphSpacing": "0"
+          },
+          "type": "typography"
+        },
+        "h4": {
+          "value": {
+            "fontFamily": "{core.fontFamilies.heading}",
+            "fontWeight": "{core.fontWeights.karla-extrabold}",
+            "fontSize": "24",
+            "lineHeight": "32",
+            "letterSpacing": "-0.01",
+            "paragraphSpacing": "0"
+          },
+          "type": "typography"
+        },
+        "h5": {
+          "value": {
+            "fontFamily": "{core.fontFamilies.heading}",
+            "fontWeight": "{core.fontWeights.karla-bold}",
+            "fontSize": "20",
+            "lineHeight": "28",
+            "letterSpacing": "-0.01",
+            "paragraphSpacing": "0"
+          },
+          "type": "typography"
+        },
+        "h6": {
+          "value": {
+            "fontFamily": "{core.fontFamilies.heading}",
+            "fontWeight": "{core.fontWeights.karla-bold}",
+            "fontSize": "16",
+            "lineHeight": "24",
+            "letterSpacing": "0",
+            "paragraphSpacing": "0"
+          },
+          "type": "typography"
+        }
+      },
+      "body": {
+        "base": {
+          "value": {
+            "fontFamily": "{core.fontFamilies.body}",
+            "fontWeight": "{core.fontWeights.karla-regular}",
+            "fontSize": "16",
+            "lineHeight": "24",
+            "letterSpacing": "0",
+            "paragraphSpacing": "8"
+          },
+          "type": "typography"
+        },
+        "small": {
+          "value": {
+            "fontFamily": "{core.fontFamilies.body}",
+            "fontWeight": "{core.fontWeights.karla-regular}",
+            "fontSize": "14",
+            "lineHeight": "20",
+            "letterSpacing": "0",
+            "paragraphSpacing": "6"
+          },
+          "type": "typography"
+        },
+        "caption": {
+          "value": {
+            "fontFamily": "{core.fontFamilies.body}",
+            "fontWeight": "{core.fontWeights.karla-semibold}",
+            "fontSize": "12",
+            "lineHeight": "16",
+            "letterSpacing": "0.01",
+            "paragraphSpacing": "4"
+          },
+          "type": "typography"
+        }
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "text": {
+        "primary": { "value": "#e2e8f0", "type": "color" },
+        "secondary": { "value": "#cbd5e1", "type": "color" },
+        "muted": { "value": "#94a3b8", "type": "color" }
+      },
+      "border": { "value": "rgba(255, 255, 255, 0.1)", "type": "color" },
+      "surface": {
+        "1": { "value": "#1e293b", "type": "color" },
+        "2": { "value": "#334155", "type": "color" },
+        "3": { "value": "#475569", "type": "color" }
+      },
+      "flipt": {
+        "primary": { "value": "#00B8A9", "type": "color" },
+        "secondary": { "value": "#1E7BC9", "type": "color" }
+      }
+    }
+  },
+  "components": {
+    "button": {
+      "radius": { "value": "{core.radius.lg}", "type": "borderRadius" },
+      "paddingX": { "value": "16", "type": "spacing" },
+      "paddingY": { "value": "12", "type": "spacing" },
+      "primary": {
+        "default": {
+          "value": {
+            "background": "{semantic.color.primary}",
+            "borderColor": "{semantic.color.primary}",
+            "text": "{core.color.flipt.white}"
+          },
+          "type": "composition"
+        },
+        "hover": {
+          "value": {
+            "background": "{semantic.color.primary-hover}",
+            "borderColor": "{semantic.color.primary-hover}",
+            "text": "{core.color.flipt.white}"
+          },
+          "type": "composition"
+        },
+        "disabled": {
+          "value": {
+            "background": "{semantic.color.surface.2}",
+            "borderColor": "{semantic.color.border}",
+            "text": "{semantic.color.text.muted}"
+          },
+          "type": "composition"
+        }
+      },
+      "secondary": {
+        "default": {
+          "value": {
+            "background": "{semantic.color.secondary}",
+            "borderColor": "{semantic.color.secondary}",
+            "text": "{core.color.flipt.white}"
+          },
+          "type": "composition"
+        },
+        "hover": {
+          "value": {
+            "background": "{semantic.color.secondary-hover}",
+            "borderColor": "{semantic.color.secondary-hover}",
+            "text": "{core.color.flipt.white}"
+          },
+          "type": "composition"
+        },
+        "disabled": {
+          "value": {
+            "background": "{semantic.color.surface.2}",
+            "borderColor": "{semantic.color.border}",
+            "text": "{semantic.color.text.muted}"
+          },
+          "type": "composition"
+        }
+      },
+      "outline": {
+        "default": {
+          "value": {
+            "background": "transparent",
+            "borderColor": "{semantic.color.primary}",
+            "text": "{semantic.color.primary}"
+          },
+          "type": "composition"
+        },
+        "hover": {
+          "value": {
+            "background": "{semantic.color.surface.2}",
+            "borderColor": "{semantic.color.primary}",
+            "text": "{semantic.color.primary}"
+          },
+          "type": "composition"
+        },
+        "disabled": {
+          "value": {
+            "background": "transparent",
+            "borderColor": "{semantic.color.border}",
+            "text": "{semantic.color.text.muted}"
+          },
+          "type": "composition"
+        }
+      },
+      "accent": {
+        "default": {
+          "value": {
+            "background": "{semantic.color.accent}",
+            "borderColor": "{semantic.color.accent}",
+            "text": "{core.color.flipt.white}"
+          },
+          "type": "composition"
+        }
+      },
+      "danger": {
+        "default": {
+          "value": {
+            "background": "{semantic.color.danger}",
+            "borderColor": "{semantic.color.danger}",
+            "text": "{core.color.flipt.white}"
+          },
+          "type": "composition"
+        }
+      },
+      "gradient": {
+        "primary": {
+          "value": {
+            "backgroundGradient": "{core.color.gradient.brand}",
+            "text": "{core.color.flipt.white}"
+          },
+          "type": "composition"
+        }
+      }
+    },
+    "shadow": {
+      "sm": { "value": "0 1px 2px 0 rgba(0, 0, 0, 0.05)", "type": "boxShadow" },
+      "md": { "value": "0 1px 3px 0 rgba(0, 0, 0, 0.1)", "type": "boxShadow" },
+      "lg": { "value": "0 10px 15px -3px rgba(0, 0, 0, 0.1)", "type": "boxShadow" }
+    }
+  },
+  "$themes": [
+    {
+      "id": "flipt-light",
+      "name": "FLiPT Light",
+      "group": "FLiPT",
+      "selectedTokenSets": {
+        "core": "source",
+        "semantic": "enabled",
+        "light": "enabled",
+        "dark": "disabled"
+      }
+    },
+    {
+      "id": "flipt-dark",
+      "name": "FLiPT Dark",
+      "group": "FLiPT",
+      "selectedTokenSets": {
+        "core": "source",
+        "semantic": "enabled",
+        "light": "disabled",
+        "dark": "enabled"
+      }
+    }
+  ]
+}

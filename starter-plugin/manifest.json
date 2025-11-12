@@ -1,0 +1,10 @@
+{
+  "name": "FLiPT Starter",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "relaunchButtons": [
+    { "command": "setup", "name": "Setup FLiPT Starter" }
+  ]
+}
+
